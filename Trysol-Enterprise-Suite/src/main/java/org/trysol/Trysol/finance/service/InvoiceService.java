@@ -29,7 +29,6 @@ public class InvoiceService {
     }
 
     public void appendInvoiceToExcel(Invoice invoice) {
-
         try {
             Workbook workbook;
             Sheet sheet;
